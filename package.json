@@ -1,0 +1,24 @@
+{
+  "name": "rankernal-ai",
+  "version": "1.3.0",
+  "description": "RANKERNAL AI - SEO intelligence engine exposed as a Claude MCP connector (stateful Streamable HTTP + OAuth metadata stubs + legacy SSE).",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.17.0 <23"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "zod": "^3.23.8"
+  },
+  "keywords": ["mcp", "claude", "seo", "rankernal", "serp", "competitor-analysis", "geo-seo"],
+  "license": "MIT"
+}

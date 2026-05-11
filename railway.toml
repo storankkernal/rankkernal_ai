@@ -1,0 +1,9 @@
+# DO NOT set buildCommand. Nixpacks auto-detects npm ci from package-lock.json.
+# Setting buildCommand = "npm ci" causes EBUSY on /app/node_modules/.cache.
+
+[deploy]
+startCommand = "npm start"
+healthcheckPath = "/health"
+healthcheckTimeout = 30
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 5
